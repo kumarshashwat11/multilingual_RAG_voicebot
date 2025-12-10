@@ -1,0 +1,57 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python packaging
+*.egg-info/
+dist/
+build/
+wheels/
+pip-wheel-metadata/
+
+# Project specific
+output.wav
+flagged/
+ingest/*.pyc
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment / secrets
+.env
+.env.* 
+secrets.yml
+*.key
+*.pem
+*.crt
+*.p12
+
+# SSH / credentials
+id_rsa*
+id_dsa*
+*.pub
+
+# lock / local config (if you don't want these in git)
+uv.lock
+*.local
+
+# Weaviate local embedded DB
+.weaviate_embedded/
+weaviate/
+weaviate.db/
+*.db
+
